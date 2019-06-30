@@ -16,5 +16,5 @@
 ## 리팩토링시
   1. js 문제풀이 파일 수정
   2. commit 메세지: refactor #[이슈번호]-[리팩토링 내용]
-    * ex) resolve #2-string-string
+    * ex) refactor #2-string-string
   
