@@ -5,8 +5,11 @@
     * 타이틀: [문제 대분류]: [문제이름]  
     * Assignees에 본인 등록
 
-  3. js 문제풀이 파일 작성
+  3. js 문제풀이 파일 작성  
     * js 파일 최상단에는 문제 링크를 써놔야함
+
+  4. README.md 에 푼 문제 형식대로 작성
+
   4. commit 메세지: resolve #[이슈번호]-[문제이름]
     * ex) resolve #2-string-string
 
