@@ -10,7 +10,10 @@
 
   4. README.md 에 푼 문제 형식대로 작성
 
-  4. commit 메세지: resolve #[이슈번호]-[문제이름]
+  4. commit 메세지  
+    * 머지 메세지: resolve #[이슈번호]-[문제이름]
+    * 잡것 메세지: chore #[이슈번호]-[수정내용]
+    * 리팩토링 메세지: refactor #[이슈번호]-[수정내용]
     * ex) resolve #2-string-string
 
   5. Pull Request 시 yeonjuan 리뷰어로 등록
